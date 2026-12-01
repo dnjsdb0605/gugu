@@ -8,7 +8,7 @@ import {
 import { MascotImage } from './MascotImage';
 import { ConfettiOverlay } from './ConfettiOverlay';
 
-const TROPHY_FOX_URL = '/src/assets/images/trophy_star_celebration_1795970144359.jpg';
+const TROPHY_FOX_URL = `${import.meta.env.BASE_URL}src/assets/images/trophy_star_celebration_1795970144359.jpg`;
 
 interface ResultScreenProps {
   dan: DanSelection;

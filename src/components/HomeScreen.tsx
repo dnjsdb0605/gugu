@@ -8,7 +8,7 @@ import {
 } from '../utils/gugudan';
 import { MascotImage } from './MascotImage';
 
-const MASCOT_FOX_URL = '/src/assets/images/mascot_star_fox_1795970142622.jpg';
+const MASCOT_FOX_URL = `${import.meta.env.BASE_URL}src/assets/images/mascot_star_fox_1795970142622.jpg`;
 
 interface HomeScreenProps {
   progress: SavedProgress;
